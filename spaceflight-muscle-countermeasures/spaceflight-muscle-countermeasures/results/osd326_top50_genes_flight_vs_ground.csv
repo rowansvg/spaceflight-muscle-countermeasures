@@ -1,0 +1,51 @@
+gene,gene_name,direction,times_change,adjusted_p,avg_activity
+Tnnt1,"troponin T1, skeletal, slow",lower in space,13.2,3.24720487163013e-27,1161
+Tnnc1,"troponin C, cardiac/slow skeletal",lower in space,17.0,4.2582576536773595e-22,886
+Tnni1,"troponin I, skeletal, slow 1",lower in space,23.5,2.8050925180995504e-15,379
+Mylk4,"myosin light chain kinase family, member 4",lower in space,2.8,2.37723541959672e-13,15717
+Myh7,"myosin, heavy polypeptide 7, cardiac muscle, beta",lower in space,32.1,1.8615631381788902e-09,1963
+Tppp3,tubulin polymerization-promoting protein family member 3,higher in space,2.5,5.99090308128572e-08,2558
+Ptpn3,"protein tyrosine phosphatase, non-receptor type 3",lower in space,3.1,1.34006624582083e-07,710
+Myoz2,myozenin 2,lower in space,4.7,1.44315833167217e-06,602
+Myl2,"myosin, light polypeptide 2, regulatory, cardiac, slow",lower in space,10.6,1.44315833167217e-06,1723
+Gck,glucokinase,lower in space,6.2,1.49158712441014e-06,159
+Lrrc30,leucine rich repeat containing 30,higher in space,2.0,4.94706359501516e-06,3175
+Myh2,"myosin, heavy polypeptide 2, skeletal muscle, adult",lower in space,2.8,5.47066900870312e-06,11539
+Per3,period circadian clock 3,lower in space,2.8,6.71860391351983e-05,2180
+Avil,advillin,higher in space,2.5,0.0001255623377127,1435
+Gstm2,"glutathione S-transferase, mu 2",higher in space,2.3,0.0001554860142786,2025
+Sec14l5,SEC14-like lipid binding 5,higher in space,2.2,0.0001999040422274,7108
+Ppp1r3c,"protein phosphatase 1, regulatory subunit 3C",higher in space,2.0,0.000213010854122,4669
+Amotl1,angiomotin-like 1,higher in space,1.6,0.0002247363130838,9485
+ENSMUSG00000105731,,higher in space,2.8,0.0002635366087157,792
+Cep85l,centrosomal protein 85-like,lower in space,2.5,0.0003292505094576,430
+Golga7b,golgin A7B,higher in space,2.6,0.000429837985951,399
+Tnfaip2,"tumor necrosis factor, alpha-induced protein 2",higher in space,2.4,0.0005719312301212,2709
+Atp1b1,"ATPase, Na+/K+ transporting, beta 1 polypeptide",lower in space,2.1,0.0007371845748063,1050
+Mettl21e,methyltransferase like 21E,higher in space,3.8,0.0007371845748063,130
+Ddit4l,DNA-damage-inducible transcript 4-like,higher in space,1.8,0.0007668470071815,10548
+Lsm6,"LSM6 homolog, U6 small nuclear RNA and mRNA degradation associated",higher in space,1.8,0.0008017579500537,2092
+Nfil3,"nuclear factor, interleukin 3, regulated",higher in space,3.1,0.0008074153503813,511
+Pfn2,profilin 2,lower in space,1.9,0.0008199175024695,1570
+Gm15772,ribosomal protein L26 pseudogene,higher in space,2.9,0.0009378518540146,426
+Grip2,glutamate receptor interacting protein 2,higher in space,1.9,0.0009998863705664,1233
+Myl3,"myosin, light polypeptide 3",lower in space,50.6,0.0009998863705664,1532
+Mir22hg,Mir22 host gene (non-protein coding),lower in space,2.5,0.0012110651340586,894
+Pdzd7,PDZ domain containing 7,higher in space,2.3,0.0014417411720109,1578
+Peg3,paternally expressed 3,higher in space,1.8,0.0020152031224083,4553
+Atp5mc3,ATP synthase membrane subunit c locus 3,lower in space,1.7,0.0021579360984162,10166
+Dyrk2,dual-specificity tyrosine phosphorylation regulated kinase 2,higher in space,2.0,0.0023440182558283,1273
+Map1lc3a,microtubule-associated protein 1 light chain 3 alpha,higher in space,1.8,0.0027436291151241,10708
+Srrm4os,"serine/arginine repetitive matrix 4, opposite strand",higher in space,3.6,0.0027712471931894,206
+Pim1,proviral integration site 1,higher in space,2.2,0.0032377654806595,868
+Sort1,sortilin 1,higher in space,1.6,0.0033733188548954,2065
+Atp2a2,"ATPase, Ca++ transporting, cardiac muscle, slow twitch 2",lower in space,2.4,0.0033997630213864,900
+Cadm1,cell adhesion molecule 1,higher in space,2.4,0.0033997630213864,373
+Nr1d1,"nuclear receptor subfamily 1, group D, member 1",higher in space,2.2,0.003720819655707,3890
+Ciart,circadian associated repressor of transcription,lower in space,3.6,0.003720819655707,437
+Dcaf4,DDB1 and CUL4 associated factor 4,higher in space,1.9,0.0039571887251386,847
+Triobp,TRIO and F-actin binding protein,higher in space,1.8,0.0039571887251386,1366
+Coq10b,coenzyme Q10B,lower in space,3.4,0.0041234139271709,167
+ENSMUSG00000120158,,higher in space,3.2,0.0046023755540388,217
+Tpm3,"tropomyosin 3, gamma",lower in space,2.1,0.004689641820959,2075
+Nrep,neuronal regeneration related protein,lower in space,1.9,0.0046991846846317,1735

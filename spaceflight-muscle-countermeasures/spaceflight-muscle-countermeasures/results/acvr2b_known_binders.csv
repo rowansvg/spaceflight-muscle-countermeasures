@@ -1,0 +1,14 @@
+chembl_id,name,type,value,units,pchembl,smiles,assay,year
+CHEMBL5653589,,Kd,3.019,nM,8.52,Cc1ccc(C(=O)Nc2cccc(C(F)(F)F)c2)cc1Nc1nc(-c2cccnc2)nc2nn(C)cc12,Binding affinity to human ACVR2B incubated for 45 mins by Ki,2018
+CHEMBL1241674,,Kd,7.6,nM,8.12,CC(C)n1nc(-c2cc3cc(O)ccc3[nH]2)c2c(N)ncnc21,Binding constant for ACVR2B kinase domain,2011
+CHEMBL386051,,Kd,9.1,nM,8.04,CSc1cccc(Nc2ncc3cc(-c4c(Cl)cccc4Cl)c(=O)n(C)c3n2)c1,Binding constant for ACVR2B kinase domain,2011
+CHEMBL1808264,,IC50,10.0,nM,8.0,CC(C)c1nc(-c2ccc(F)c(NS(=O)(=O)c3c(F)cccc3F)c2)c(-c2ccnc(Nc3ccc(N4CCOCC4)nc3)n2)s1,Inhibition of ACTR-2B,2011
+CHEMBL5591770,,IC50,17.9,nM,7.75,COc1cnccc1-n1cc(N(c2nc(C(N)=O)c(-c3cc(C(C)=O)c[nH]3)s2)C2CC2)cn1,Inhibition of ACTR2B (unknown origin) by TR-FRET assay,2024
+CHEMBL5595138,,IC50,68.9,nM,7.16,CC(=O)c1c[nH]c(-c2sc(N(c3cnn(-c4ccncc4CO)c3)C3CC3)nc2C(N)=O)c1,Inhibition of ACTR2B (unknown origin) by TR-FRET assay,2024
+CHEMBL1090090,VX-702,Kd,92.0,nM,7.04,NC(=O)c1ccc(N(C(N)=O)c2c(F)cccc2F)nc1-c1ccc(F)cc1F,Binding affinity to ACVR2beta,2010
+CHEMBL2041933,AZD-7762,Kd,253.0,nM,6.6,NC(=O)Nc1cc(-c2cccc(F)c2)sc1C(=O)N[C@H]1CCCNC1,"Kinobeads (epsilon), multiple immobilized ATP-competitive br",2017
+CHEMBL6172244,,IC50,364.0,nM,6.44,CC#CCn1cc(N(CC2CC2)c2nc(C(N)=O)c(-c3cc(C(=O)N(C)C)c[nH]3)s2)cn1,Inhibition of ACTR2B (unknown origin) by TR-FRET assay,2025
+CHEMBL1908397,KW-2449,Kd,370.0,nM,6.43,O=C(c1ccc(/C=C/c2n[nH]c3ccccc23)cc1)N1CCNCC1,Binding constant for ACVR2B kinase domain,2011
+CHEMBL403989,TG100-801,Kd,419.0,nM,6.38,Cc1cc(-c2cc(OC(=O)c3ccccc3)ccc2Cl)cc2nnc(Nc3ccc(OCCN4CCCC4)cc3)nc12,"Kinobeads (epsilon), multiple immobilized ATP-competitive br",2017
+CHEMBL5416410,DASATINIB,Kd,570.0,nM,6.24,Cc1nc(Nc2ncc(C(=O)Nc3c(C)cccc3Cl)s2)cc(N2CCN(CCO)CC2)n1.O,Binding constant for ACVR2B kinase domain,2008
+CHEMBL3991933,,Kd,901.0,nM,6.04,Cc1nc2cc(-c3nn(C(C)C)c4ncnc(N)c34)ccc2o1,"Kinobeads (epsilon), multiple immobilized ATP-competitive br",2017

@@ -1,0 +1,4 @@
+held_out,n_genes,direction_agrees_pct,null_mean_pct,null_95th_pct,effect_size_rho,binomial_p
+RR1,1311,50.2,49.9,52.1,0.111,0.45601963238212667
+RR23,1979,51.2,50.0,51.9,0.045,0.140293926039524
+RR4,1497,50.5,50.1,52.2,0.07,0.35874217326712105

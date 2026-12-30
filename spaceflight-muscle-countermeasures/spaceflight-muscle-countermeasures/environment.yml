@@ -1,0 +1,22 @@
+name: spaceflight-muscle
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  # Python 3.11: AutoDock Vina's conda build has no wheel for 3.13.
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - requests
+
+  # docking
+  - vina
+  - smina          # provides the vinardo and dkoes_scoring functions
+  - rdkit
+  - openbabel
+
+  # differential expression
+  - r-base=4.3
+  - bioconductor-deseq2

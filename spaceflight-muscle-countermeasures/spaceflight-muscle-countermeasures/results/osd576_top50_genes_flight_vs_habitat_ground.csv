@@ -1,0 +1,51 @@
+gene,gene_name,direction,times_change,adjusted_p,avg_activity
+Pnmt,phenylethanolamine-N-methyltransferase,higher in space,16.0,1.5e-146,526
+Nmrk2,nicotinamide riboside kinase 2,lower in space,15.2,2.2e-30,7196
+Jup,junction plakoglobin,higher in space,2.1,4.6e-30,2302
+Lcn2,lipocalin 2,higher in space,14.3,3.8e-27,901
+Gm35546,"predicted gene, 35546",lower in space,3.7,3.8e-27,199
+ENSMUSG00000106019,(name not in NASA table),higher in space,2.2,1.1e-24,748
+Slc43a1,"solute carrier family 43, member 1",higher in space,6.4,6.9e-23,1208
+Fkbp5,FK506 binding protein 5,higher in space,2.6,6.9e-23,8653
+Prkcd,"protein kinase C, delta",higher in space,3.5,1.6e-21,1017
+Zfp423,zinc finger protein 423,higher in space,2.1,2.2e-21,480
+Pgap3,post-GPI attachment to proteins 3,higher in space,3.1,2.3e-21,141
+Fzd4,frizzled class receptor 4,higher in space,2.2,3e-19,5288
+Dbp,D site albumin promoter binding protein,lower in space,4.0,3e-19,922
+Sesn1,sestrin 1,higher in space,3.9,3.7e-19,3060
+Cirbp,cold inducible RNA binding protein,higher in space,2.3,6.9e-19,1360
+Cdkn1a,cyclin dependent kinase inhibitor 1A,higher in space,5.4,1.8e-18,2715
+Atosa,atos homolog A,higher in space,3.6,1.8e-18,2522
+Greb1,gene regulated by estrogen in breast cancer protein,higher in space,3.9,1.8e-18,58
+Abhd15,abhydrolase domain containing 15,higher in space,3.6,3.7e-18,32
+Pnpla2,patatin-like phospholipase domain containing 2,higher in space,2.2,5.8e-17,6573
+ENSMUSG00000110626,(name not in NASA table),higher in space,8.7,6.1e-17,48
+Olfml3,olfactomedin-like 3,higher in space,2.2,1.4e-16,655
+Noct,nocturnin,lower in space,2.2,4.4e-16,1451
+Glb1l2,"galactosidase, beta 1-like 2",higher in space,4.2,5.2e-16,267
+Acvr1b,"activin A receptor, type 1B",higher in space,2.3,7.7e-16,4021
+Zc3h6,zinc finger CCCH type containing 6,higher in space,2.5,1e-15,631
+Gnmt,glycine N-methyltransferase,higher in space,4.0,1.1e-15,47
+Mocs1,molybdenum cofactor synthesis 1,higher in space,2.2,1.1e-15,570
+Aurka,aurora kinase A,lower in space,2.8,4e-15,187
+Il6ra,"interleukin 6 receptor, alpha",higher in space,2.8,5.7e-15,1131
+Bex1,brain expressed X-linked 1,lower in space,2.6,5.9e-15,276
+Klhl38,kelch-like 38,higher in space,3.2,4.9e-14,5069
+Hes1,hes family bHLH transcription factor 1,lower in space,2.6,5.1e-14,373
+Maf,MAF bZIP transcription factor,lower in space,2.3,9.4e-14,5568
+Gm16062,predicted gene 16062,lower in space,3.2,1.1e-13,1251
+P4ha1,"procollagen-proline, 2-oxoglutarate 4-dioxygenase (proline 4-hydroxylase), alpha 1 polypeptide",lower in space,2.0,1.7e-13,2371
+Pik3r1,phosphoinositide-3-kinase regulatory subunit 1,higher in space,2.4,2.7e-13,8865
+Pik3ip1,phosphoinositide-3-kinase interacting protein 1,higher in space,2.7,2.7e-13,1493
+Podxl,podocalyxin-like,lower in space,2.2,2.7e-13,1207
+Serpinh1,"serine (or cysteine) peptidase inhibitor, clade H, member 1",lower in space,3.1,2.8e-13,2921
+Pdgfd,"platelet-derived growth factor, D polypeptide",lower in space,2.2,4.2e-13,241
+Plcd4,"phospholipase C, delta 4",lower in space,2.7,6.3e-13,2270
+Ampd3,adenosine monophosphate deaminase 3,higher in space,2.4,7.7e-13,513
+Zfp956,zinc finger protein 956,higher in space,2.0,1.5e-12,517
+Per2,period circadian clock 2,lower in space,2.1,1.8e-12,745
+Ccnd1,cyclin D1,lower in space,3.1,2.1e-12,157
+Hspa1a,heat shock protein 1A,lower in space,10.3,2.5e-12,684
+Ehhadh,"enoyl-Coenzyme A, hydratase/3-hydroxyacyl Coenzyme A dehydrogenase",higher in space,2.3,2.8e-12,588
+Cntfr,ciliary neurotrophic factor receptor,lower in space,3.4,3.2e-12,342
+Col24a1,"collagen, type XXIV, alpha 1",lower in space,2.1,4e-12,268
