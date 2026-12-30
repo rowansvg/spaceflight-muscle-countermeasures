@@ -1,0 +1,65 @@
+a,b,score,evidence,dir_a,dir_b
+ACVR2B,GJA5,0.44,{'tscore': 0.44},up,down
+ADAMTS1,ADAMTS2,0.548,"{'pscore': 0.092, 'ascore': 0.076, 'tscore': 0.504}",down,up
+ADAMTS1,MMP14,0.416,"{'ascore': 0.083, 'escore': 0.045, 'tscore': 0.386}",down,up
+ADAMTS1,VCAN,0.673,"{'ascore': 0.061, 'tscore': 0.667}",down,down
+ADAMTS2,MMP14,0.417,"{'ascore': 0.208, 'escore': 0.045, 'tscore': 0.291}",up,up
+ADAMTS9,VCAN,0.613,"{'ascore': 0.049, 'tscore': 0.61}",down,down
+ADCYAP1R1,FKBP5,0.479,{'tscore': 0.479},up,up
+ALAS2,SNCA,0.623,"{'ascore': 0.51, 'tscore': 0.263}",up,up
+ALDH18A1,GLUL,0.927,"{'nscore': 0.12, 'dscore': 0.8, 'tscore': 0.62}",down,up
+ALDH18A1,LARS2,0.4,"{'nscore': 0.308, 'ascore': 0.155, 'tscore': 0.055}",down,up
+ARNT2,ARNTL,0.708,"{'dscore': 0.54, 'tscore': 0.392}",down,up
+ARNT2,PLK2,0.507,"{'ascore': 0.05, 'dscore': 0.5, 'tscore': 0.046}",down,down
+ARNTL,BHLHE41,0.989,"{'escore': 0.089, 'dscore': 0.5, 'tscore': 0.978}",up,down
+ARNTL,CIART,0.782,"{'escore': 0.095, 'tscore': 0.769}",up,down
+ARNTL,NPAS2,0.999,"{'ascore': 0.11, 'escore': 0.919, 'dscore': 0.8, 'tscore': 0.991}",up,up
+ARNTL,PER2,0.997,"{'escore': 0.963, 'dscore': 0.9, 'tscore': 0.482}",up,down
+ARNTL,PLK2,0.535,"{'dscore': 0.5, 'tscore': 0.109}",up,down
+ARNTL,WEE1,0.597,{'tscore': 0.597},up,down
+ASB4,LRRC30,0.439,"{'ascore': 0.106, 'escore': 0.093, 'tscore': 0.364}",up,up
+BHLHE41,CIART,0.735,"{'ascore': 0.042, 'escore': 0.095, 'tscore': 0.719}",down,down
+BHLHE41,NPAS2,0.969,"{'ascore': 0.056, 'escore': 0.189, 'dscore': 0.5, 'tscore': 0.929}",down,up
+BHLHE41,PER2,0.999,"{'ascore': 0.044, 'escore': 0.968, 'dscore': 0.75, 'tscore': 0.952}",down,down
+BMF,DDIT4,0.505,{'tscore': 0.505},up,up
+CA14,CA4,0.662,"{'pscore': 0.159, 'dscore': 0.5, 'tscore': 0.261}",up,up
+CA4,PROM1,0.417,"{'ascore': 0.049, 'tscore': 0.413}",up,up
+CA4,SNCA,0.426,"{'ascore': 0.08, 'tscore': 0.401}",up,up
+CCRL2,CD86,0.63,"{'ascore': 0.165, 'tscore': 0.575}",up,up
+CCRL2,CXCL14,0.589,{'tscore': 0.589},up,down
+CCRL2,STAT5A,0.464,"{'ascore': 0.154, 'tscore': 0.393}",up,up
+CCRL2,STAT5B,0.401,"{'ascore': 0.074, 'tscore': 0.38}",up,up
+CD86,STAT5A,0.541,"{'ascore': 0.162, 'tscore': 0.475}",up,up
+CD86,STAT5B,0.491,"{'ascore': 0.068, 'tscore': 0.477}",up,up
+CD86,THBD,0.595,"{'ascore': 0.074, 'tscore': 0.581}",up,down
+CEBPD,DDIT4,0.503,"{'ascore': 0.122, 'tscore': 0.457}",up,up
+CIART,NPAS2,0.587,"{'ascore': 0.043, 'escore': 0.045, 'tscore': 0.585}",down,up
+CIART,PER2,0.719,"{'ascore': 0.143, 'escore': 0.095, 'tscore': 0.667}",down,down
+CXCL14,RSAD2,0.423,"{'ascore': 0.049, 'tscore': 0.419}",down,up
+DDIT4,FKBP5,0.5,"{'ascore': 0.165, 'tscore': 0.425}",up,up
+DDIT4,PFKFB3,0.417,"{'ascore': 0.166, 'tscore': 0.329}",up,up
+FADS2,FANCD2,0.422,"{'ascore': 0.057, 'tscore': 0.413}",up,up
+FADS2,PLA2G4E,0.682,"{'ascore': 0.046, 'dscore': 0.65, 'tscore': 0.126}",up,up
+FGFR3,NGFR,0.434,"{'ascore': 0.078, 'tscore': 0.412}",down,up
+GABRR1,GABRR2,0.928,"{'pscore': 0.052, 'ascore': 0.067, 'dscore': 0.9, 'tscore': 0.283}",up,up
+GLUL,LARS2,0.499,"{'nscore': 0.053, 'ascore': 0.193, 'escore': 0.127, 'tscore': 0.337}",up,up
+ITGA9,NGFR,0.484,"{'ascore': 0.048, 'escore': 0.292, 'tscore': 0.296}",down,up
+MASP1,THBD,0.66,"{'escore': 0.094, 'dscore': 0.54, 'tscore': 0.249}",up,down
+MGMT,PROM1,0.575,{'tscore': 0.575},down,up
+MMP14,SPOCK2,0.612,{'tscore': 0.612},up,up
+NGFR,PROM1,0.592,{'tscore': 0.592},up,up
+NGFR,TNFRSF19,0.625,{'tscore': 0.625},up,up
+NPAS2,PER2,0.988,"{'ascore': 0.047, 'escore': 0.619, 'dscore': 0.9, 'tscore': 0.725}",up,down
+NPAS2,WEE1,0.413,"{'ascore': 0.055, 'tscore': 0.404}",up,down
+NPNT,SH3RF2,0.419,"{'ascore': 0.053, 'tscore': 0.411}",down,up
+PDE4B,RAPGEF4,0.578,"{'ascore': 0.056, 'tscore': 0.571}",up,down
+PDE9A,SLC37A1,0.48,"{'fscore': 0.113, 'ascore': 0.064, 'tscore': 0.424}",up,up
+PER2,WEE1,0.569,"{'ascore': 0.117, 'tscore': 0.532}",down,down
+PLK2,SNCA,0.771,"{'escore': 0.625, 'tscore': 0.415}",down,up
+PLK2,WEE1,0.487,"{'ascore': 0.088, 'escore': 0.322, 'tscore': 0.238}",down,down
+PLK3,SNCA,0.429,"{'escore': 0.292, 'tscore': 0.227}",down,up
+PLK3,WEE1,0.468,"{'ascore': 0.088, 'escore': 0.322, 'tscore': 0.209}",down,down
+RAPGEF4,RASD1,0.696,"{'ascore': 0.084, 'escore': 0.178, 'tscore': 0.629}",down,down
+RASL11B,SPEF1,0.434,"{'ascore': 0.083, 'escore': 0.107, 'tscore': 0.364}",up,down
+SLC16A9,SLC22A4,0.521,"{'escore': 0.077, 'tscore': 0.502}",up,down
+STAT5A,STAT5B,0.949,"{'pscore': 0.048, 'ascore': 0.252, 'escore': 0.312, 'dscore': 0.9, 'tscore': 0.127}",up,up

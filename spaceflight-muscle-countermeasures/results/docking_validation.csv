@@ -1,0 +1,5 @@
+test,value,n
+score vs measured potency (Spearman),0.126,13
+score vs measured potency (Pearson),0.186,13
+adenine re-docking RMSD (A),4.74,10
+adenine re-docking score (kcal/mol),-5.26,1
